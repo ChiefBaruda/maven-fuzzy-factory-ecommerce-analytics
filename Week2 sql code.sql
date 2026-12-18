@@ -1,12 +1,12 @@
--- Total Number of Unique Orders
+-- Q1: Total Number of Unique Orders
 SELECT COUNT(distinct order_id) AS total_unique_orders
 FROM robs.orders_mav;
 
--- Total Revenue Generated
+-- Q2: Total Revenue Generated
 SELECT ROUND(SUM(price_usd), 2) AS total_revenue_usd
 FROM robs.order_items;
 
--- Top Five Products Generating the Highest Revenue
+-- Q3: Top Five Products Generating the Highest Revenue
 SELECT 
     p.product_id,
     p.product_name,
@@ -19,7 +19,7 @@ GROUP BY p.product_id, p.product_name
 ORDER BY total_revenue_usd DESC
 LIMIT 5;
 
---  product categories or product types perform best
+-- Q4:  product categories or product types perform best
 -- Option A: Inferred Product Type (Bears vs. Other Plush)
 SELECT 
     CASE 
@@ -46,7 +46,7 @@ FROM order_items
 GROUP BY item_role
 ORDER BY total_revenue_usd DESC;
 
--- Marketing Sources Generating the Most Website Sessions
+-- Q5: Marketing Sources Generating the Most Website Sessions
 SELECT 
     COALESCE(NULLIF(utm_source, ''), 'Direct / Organic (No UTM)') AS marketing_source,
     COUNT(website_session_id) AS total_sessions,
@@ -55,7 +55,7 @@ FROM website_sessions
 GROUP BY marketing_source
 ORDER BY total_sessions DESC;
 
--- Device Type Generating the Most Website Traffic
+-- Q6: Device Type Generating the Most Website Traffic
 SELECT 
     device_type,
     COUNT(website_session_id) AS total_sessions,
@@ -64,7 +64,7 @@ FROM robs.website_sessions
 GROUP BY device_type
 ORDER BY total_sessions DESC;
 
--- Website Session-to-Order Conversion Rate
+-- Q7: Website Session-to-Order Conversion Rate
 SELECT 
     COUNT(DISTINCT ws.website_session_id) AS total_sessions,
     COUNT(DISTINCT o.order_id) AS total_orders,
@@ -73,7 +73,7 @@ FROM robs.website_sessions ws
 LEFT JOIN orders_mav o 
     ON ws.website_session_id = o.website_session_id;
 
--- Total Number and Value of Refunds
+-- Q8: Total Number and Value of Refunds
 SELECT 
     COUNT(DISTINCT order_item_refund_id) AS total_refunds,
     ROUND(SUM(refund_amount_usd), 2) AS total_refund_value_usd
@@ -102,7 +102,7 @@ UNION ALL
  ORDER BY monthly_revenue_usd ASC
  LIMIT 1);
  
- -- Average Order Value (AOV)
+ -- Q10:  Average Order Value (AOV)
  SELECT 
     ROUND(AVG(price_usd), 2) AS average_order_value_usd
 FROM orders_mav;
