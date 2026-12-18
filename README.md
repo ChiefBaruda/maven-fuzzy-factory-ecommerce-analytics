@@ -70,5 +70,5 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 
 ## Author
 * **Week 2 Project — AnalystLab Africa Data Analytics Internship**
-* LinkedIn: [Add your LinkedIn profile link]
-* X (Twitter): [Add your X profile link]
+* LinkedIn: [www.linkedin.com/in/michael-ajabosikwa-12441a267]
+* X (Twitter): [https://x.com/ChiefBaruda]
