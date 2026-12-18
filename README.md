@@ -1,4 +1,4 @@
-# Maven Fuzzy Factory — E-commerce Sales Performance & Customer Behaviour Analysis
+# Maven Fuzzy Factory - E-commerce Sales Performance & Customer Behaviour Analysis
 
 An end-to-end analytics project built for **Week 2** of the **AnalystLab Africa** Data Analytics Internship. This project transforms raw e-commerce transaction and web session logs into an interactive **Power BI dashboard** supported by **Excel** data preparation and **SQL** analysis.
 
@@ -61,14 +61,14 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 ---
 
 ## Repository Structure
-* `docs/data_cleaning_notes.md` — Full documentation of Excel cleaning steps, table schemas, and Power BI relationship fixes.
+* `docs/data_cleaning_notes.md` - Full documentation of Excel cleaning steps, table schemas, and Power BI relationship fixes.
 * `sql/` — SQL scripts for exploration and KPI verification.
-* `powerbi/` — Complete `.pbix` dashboard file.
-* `reports/` — Analytical PDF report with executive summary and recommendations.
+* `powerbi/` - Complete `.pbix` dashboard file.
+* `reports/` - Analytical PDF report with executive summary and recommendations.
 
 ---
 
 ## Author
-* **Week 2 Project — AnalystLab Africa Data Analytics Internship**
+* **Week 2 Project - AnalystLab Africa Data Analytics Internship**
 * LinkedIn: [www.linkedin.com/in/michael-ajabosikwa-12441a267]
 * X (Twitter): [https://x.com/ChiefBaruda]
