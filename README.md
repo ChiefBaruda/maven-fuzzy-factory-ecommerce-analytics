@@ -62,7 +62,7 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 
 ## Repository Structure
 * `docs/data_cleaning_notes.md` - Full documentation of Excel cleaning steps, table schemas, and Power BI relationship fixes.
-* `sql/` — SQL scripts for exploration and KPI verification.
+* sql/week2_sql-code.sql-SQL for queries exploration and KPI verification.
 * `powerbi/` - Complete `.pbix` dashboard file.
 * `reports/` - Analytical PDF report with executive summary and recommendations.
 
