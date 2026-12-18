@@ -42,7 +42,7 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 
 ## Dashboard Preview
 
-![Dashboard Preview](Screenshot 2026-12-18 121046.png)
+![Dashboard Preview](Dashboard%20Screenshot.png)
 
 ### Interactive Features
 * **Slicers:** Date, Product (`product_name`), Marketing Channel (`utm_source`), and Device Type (`device_type`).
