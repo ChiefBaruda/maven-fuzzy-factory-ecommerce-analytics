@@ -68,6 +68,22 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 
 ---
 
+## Datasets
+
+This project uses the Maven Fuzzy Factory e-commerce dataset. Because GitHub's browser uploader caps individual files at 25 MiB, the four smaller tables are committed in the repository while larger tables (`website_sessions` and `website_pageviews`) are distributed as archives.
+
+### Smaller Tables (In Repository)
+- `order_item_refunds.csv`
+- `order_items.csv`
+- `orders_mav.csv`
+- `products.csv`
+
+### Raw & Cleaned Downloads
+- **Raw datasets (`.zip`):** [Download Raw Datasets](https://drive.google.com/drive/folders/11vqqL7EXGTSHiDfv0RIoUr2cP8ZmR7VG?usp=sharing)
+- **Cleaned datasets (`.zip` / `.xlsx`):** [Download Cleaned Datasets](https://drive.google.com/drive/folders/1jYcb__6UILbMxm9xVe_RiiwB2NJQ3-DE?usp=sharing)
+
+---
+
 ## Author
 * **Week 2 Project - AnalystLab Africa Data Analytics Internship**
 * LinkedIn: [www.linkedin.com/in/michael-ajabosikwa-12441a267]
