@@ -72,10 +72,10 @@ Maven Fuzzy Factory has strong customer demand and a good sales rate. The store 
 ---
 
 ## Repository Structure
-* `docs/data_cleaning_notes.md` - Full documentation of Excel cleaning steps, table schemas, and Power BI relationship fixes.
-* sql/week2_sql-code.sql-SQL queries exploration and KPI verification.
-* `powerbi/` - Complete `.pbix` dashboard file.
-* `reports/` - Analytical PDF report with executive summary and recommendations.
+* `docs/` - Project documentation and notes
+* `sql/` - SQL queries for exploration and KPI checks
+* `Dashboard Screenshot.png` - Power BI dashboard preview
+* `README.md` - Project overview, findings, and dataset links
 
 ---
 
