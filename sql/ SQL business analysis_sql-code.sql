@@ -19,8 +19,8 @@ GROUP BY p.product_id, p.product_name
 ORDER BY total_revenue_usd DESC
 LIMIT 5;
 
--- Q4:  product categories or product types perform best
--- Option A: Inferred Product Type (Bears vs. Other Plush)
+-- Q4:  product categories or product types perform best;
+-- Inferred Product Type (Bears vs. Other Plush)
 SELECT 
     CASE 
         WHEN p.product_name LIKE '%Bear%' THEN 'Bear Plush'
@@ -34,7 +34,7 @@ JOIN products p
 GROUP BY product_type
 ORDER BY total_revenue_usd DESC;
 
--- Option B: Primary Product vs. Cross-Sell Item Performance
+-- Primary Product vs. Cross-Sell Item Performance
 SELECT 
     CASE 
         WHEN is_primary_item = 1 THEN 'Primary Item'
@@ -79,7 +79,7 @@ SELECT
     ROUND(SUM(refund_amount_usd), 2) AS total_refund_value_usd
 FROM order_item_refunds;
 
--- Months Recording the Highest and Lowest Revenue
+-- Q9: Months Recording the Highest and Lowest Revenue
 -- All months ranked from highest to lowest revenue
 SELECT 
     DATE_FORMAT(created_date, '%Y-%m') AS revenue_month,
