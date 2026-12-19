@@ -50,14 +50,25 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 
 ---
 
-## Key Business Insights & Recommendations
+## Key Findings
 
-1. **Strong Funnel Efficiency with Upsell Potential:** `473K` sessions converted into `32K` orders (`6.83%` CVR) at a `$59.99` AOV. Focus on maintaining checkout speed while testing product bundles to push AOV higher.
-2. **Revenue Concentration in Flagship SKU:** *The Original Mr. Fuzzy* drives both the highest revenue and the highest dollar refund volume. Protect quality control and product-page expectations while promoting secondary SKUs (*The Forever Love Bear*, *The Birthday Sugar Panda*, *The Hudson River Mini bear*).
-3. **Item-Level Refund Tracking:** With `$85.34K` in refunds (~`4.4%` of revenue), linking refunds at the `order_item_id` level enables accurate per-product refund rate monitoring rather than blunt order-level totals.
-4. **Seasonality & Growth Planning:** Monthly trend drill-downs highlight multi-year scaling and seasonal peaks. Align inventory planning and ad budgets ahead of peak months.
-5. **Channel & Device Optimization:** Cross-filtering by `utm_source` and `device_type` reveals differences in traffic share across `gsearch`, `bsearch`, `socialbook`, direct/null traffic, desktop, and mobile. Reallocate spend toward channels with strong conversion-to-refund ratios.
+1. **Good Sales Conversion:** Out of 473K website visits, the store made 32K orders (a 6.83% conversion rate), with customers spending an average of $59.99 per order.
+2. **One Product Brings in Most Sales:** *The Original Mr. Fuzzy* brings in the highest sales, but it also has the highest number of refunds.
+3. **Refunds Add Up:** Total refunds reached $85.34K (about 4.4% of total sales). Checking refunds per item helps show which products like *The Forever Love Bear*, *The Birthday Sugar Panda*, and *The Hudson River Mini Bear* are being returned the most.
+4. **Sales Change by Season:** Monthly sales show clear busy seasons and steady growth over time.
+5. **Different Results by Channel and Device:** Traffic and sales performance vary across `gsearch`, `bsearch`, `socialbook`, direct visits, desktop, and mobile.
 
+## Recommendations
+
+1. **Increase Order Size:** Offer product bundles at checkout to encourage customers to buy more per order, while keeping the checkout fast and easy.
+2. **Improve the Top Product and Promote Others:** Check the quality and product description of *The Original Mr. Fuzzy* to reduce returns, and promote other products more so the store does not rely on just one item.
+3. **Track Returns for Each Product:** Keep checking refunds by individual item so the team can quickly spot and fix problem products.
+4. **Get Ready for Busy Months:** Stock up on inventory and increase ads before the busiest months of the year.
+5. **Spend Ad Money Smarter:** Put more of the ad budget into the channels and devices that bring in the most sales with the fewest returns.
+
+## Conclusion
+
+Maven Fuzzy Factory has strong customer demand and a good sales rate. The store can grow its profits even more by reducing returns on its top products, promoting a wider mix of items, and focusing its ads on the best-performing channels and busy seasons.
 ---
 
 ## Repository Structure
@@ -70,13 +81,14 @@ Management needs clear visibility into traffic acquisition, conversion efficienc
 
 ## Datasets
 
-This project uses the Maven Fuzzy Factory e-commerce dataset. Because GitHub's browser uploader caps individual files at 25 MiB, the four smaller tables are committed in the repository while larger tables (`website_sessions` and `website_pageviews`) are distributed as archives.
+The dataset contains six tables from Maven Fuzzy Factory:;
 
-### Smaller Tables (In Repository)
 - `order_item_refunds.csv`
 - `order_items.csv`
 - `orders_mav.csv`
 - `products.csv`
+- `website_pageviews.csv`
+- `website_sessions.csv`
 
 ### Raw & Cleaned Downloads
 - **Raw datasets:** [Download Raw Datasets](https://drive.google.com/drive/folders/11vqqL7EXGTSHiDfv0RIoUr2cP8ZmR7VG?usp=sharing)
