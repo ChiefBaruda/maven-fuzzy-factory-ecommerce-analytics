@@ -79,8 +79,8 @@ This project uses the Maven Fuzzy Factory e-commerce dataset. Because GitHub's b
 - `products.csv`
 
 ### Raw & Cleaned Downloads
-- **Raw datasets (`.zip`):** [Download Raw Datasets](https://drive.google.com/drive/folders/11vqqL7EXGTSHiDfv0RIoUr2cP8ZmR7VG?usp=sharing)
-- **Cleaned datasets (`.zip` / `.xlsx`):** [Download Cleaned Datasets](https://drive.google.com/drive/folders/1jYcb__6UILbMxm9xVe_RiiwB2NJQ3-DE?usp=sharing)
+- **Raw datasets:** [Download Raw Datasets](https://drive.google.com/drive/folders/11vqqL7EXGTSHiDfv0RIoUr2cP8ZmR7VG?usp=sharing)
+- **Cleaned datasets:** [Download Cleaned Datasets](https://drive.google.com/drive/folders/1jYcb__6UILbMxm9xVe_RiiwB2NJQ3-DE?usp=sharing)
 
 ---
 
