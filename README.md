@@ -75,7 +75,7 @@ Maven Fuzzy Factory has strong customer demand and a good sales rate. The store 
 * `docs/` - Project documentation and notes
 * `sql/` - SQL queries for exploration and KPI checks
 * `Dashboard Screenshot.png` - Power BI dashboard preview
-* `README.md` - Project overview, findings, and dataset links
+* `README.md` - Project overview, findings, dataset links and data dictionary
 
 ---
 
