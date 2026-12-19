@@ -85,6 +85,7 @@ This project uses the Maven Fuzzy Factory e-commerce dataset. Because GitHub's b
 ---
 
 ## Author
+* **Chidiebele Michael Ajabosikwa**
 * **Week 2 Project - AnalystLab Africa Data Analytics Internship**
 * LinkedIn: [www.linkedin.com/in/michael-ajabosikwa-12441a267]
 * X (Twitter): [https://x.com/ChiefBaruda]
